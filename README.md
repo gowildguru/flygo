@@ -13,9 +13,13 @@ Run `python3 -m http.server 8000` from this directory, then open http://localhos
 ## Content updates
 
 - **Menu:** replace `assets/inflight-menu-winter-spring-2027.pdf`, update `assets/menu-cover.png`, and update the season, file size, and links in `index.html`. The supplied PDF is published as received; spelling and layout are unchanged.
-- **Destinations:** edit the destination cards in `index.html`. The initial eight destinations were verified against the signed-in Go! profile on December 23, 2026. They are destinations, not a claim of nonstop service between every city. The PDF depicts a larger planned network, which is not listed as current service here.
+- **Destinations and nonstops:** edit `data/network.json`, then run `python3 scripts/render-network.py`. This renders static, accessible cards into `index.html`. The configured network was checked December 23, 2026 and includes prepared routes as operated at the owner’s request. Only scheduled connections are included: the unused MCO–SJU market is omitted after checking schedule 12. Open stations without a configured route (such as DCA) are omitted. All nine active route pairs are included. City photos are credited and licensed in the expandable Photo credits section.
 - **Timetable:** the expandable section intentionally has no invented flight times. Replace it with verified active schedules when ready; do not import unpublished drafts as active flights. Keep a last-updated date when adding the timetable.
-- **Announcements:** edit or add articles in the news section. The initial Iceland announcement comes from the supplied menu and is labeled planned winter 2028 service.
+- **Announcements:** edit or add articles in the news section. Iceland is presented as part of the network at the owner’s request. The original menu PDF remains unchanged.
 - **Images:** supplied assets are stored locally in `assets/`. The intro offer and wide wordmark are retained for later use but are not displayed because the fare terms and displayed domain have not been established for the site.
 
 The only external runtime dependency is Google Fonts. If unavailable, the site falls back to Trebuchet MS or sans-serif. Navigation, menu download, and timetable disclosure work without JavaScript. `app.js` only updates the footer year.
+
+## Flipbook menu
+
+`menu.html` displays the six supplied PDF pages as a page-turn booklet, with next/previous buttons, a page selector, swipe and keyboard controls, reduced-motion support, and original PDF links. No third-party viewer library is used. After a PDF update, regenerate the six page images in `assets/menu-pages/` and update page labels and counts in `menu.js` and `menu.html`.
