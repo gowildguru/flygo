@@ -1,0 +1,1345 @@
+{
+  "updated": "2026-12-23",
+  "time_zone": "America/Chicago",
+  "time_basis": "Airline HQ Time (BNA), as displayed by the weekly planner. Repeating daily patterns; includes latest draft changes and all nine draft schedules at owner request.",
+  "connection_min_minutes": 45,
+  "connection_max_minutes": 1440,
+  "schedules": [
+    {
+      "id": 1921,
+      "name": "1- MCO/PHL",
+      "status": "live",
+      "source": "https://lax.airline.game/schedules/1921",
+      "flights": [
+        {
+          "number": "GO1",
+          "origin": "MCO",
+          "destination": "BNA",
+          "departure_hq": "05:00",
+          "duration_minutes": 111,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO3",
+          "origin": "BNA",
+          "destination": "PHL",
+          "departure_hq": "08:30",
+          "duration_minutes": 106,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO4",
+          "origin": "PHL",
+          "destination": "BNA",
+          "departure_hq": "11:04",
+          "duration_minutes": 122,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO2",
+          "origin": "BNA",
+          "destination": "MCO",
+          "departure_hq": "14:00",
+          "duration_minutes": 103,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO5",
+          "origin": "MCO",
+          "destination": "BNA",
+          "departure_hq": "16:31",
+          "duration_minutes": 111,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO6",
+          "origin": "BNA",
+          "destination": "MCO",
+          "departure_hq": "19:10",
+          "duration_minutes": 103,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1922,
+      "name": "2- PHL/MDW",
+      "status": "live",
+      "source": "https://lax.airline.game/schedules/1922",
+      "flights": [
+        {
+          "number": "GO7",
+          "origin": "PHL",
+          "destination": "BNA",
+          "departure_hq": "05:00",
+          "duration_minutes": 122,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO8",
+          "origin": "BNA",
+          "destination": "MDW",
+          "departure_hq": "08:30",
+          "duration_minutes": 82,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO9",
+          "origin": "MDW",
+          "destination": "BNA",
+          "departure_hq": "10:40",
+          "duration_minutes": 80,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO10",
+          "origin": "BNA",
+          "destination": "PHL",
+          "departure_hq": "12:48",
+          "duration_minutes": 106,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO11",
+          "origin": "PHL",
+          "destination": "BNA",
+          "departure_hq": "15:22",
+          "duration_minutes": 122,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO12",
+          "origin": "BNA",
+          "destination": "PHL",
+          "departure_hq": "18:12",
+          "duration_minutes": 106,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1923,
+      "name": "3- DFW/MCO",
+      "status": "live",
+      "source": "https://lax.airline.game/schedules/1923",
+      "flights": [
+        {
+          "number": "GO13",
+          "origin": "DFW",
+          "destination": "BNA",
+          "departure_hq": "06:00",
+          "duration_minutes": 101,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO14",
+          "origin": "BNA",
+          "destination": "MCO",
+          "departure_hq": "08:30",
+          "duration_minutes": 103,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO15",
+          "origin": "MCO",
+          "destination": "BNA",
+          "departure_hq": "11:01",
+          "duration_minutes": 111,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO16",
+          "origin": "BNA",
+          "destination": "DFW",
+          "departure_hq": "13:40",
+          "duration_minutes": 117,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO17",
+          "origin": "DFW",
+          "destination": "BNA",
+          "departure_hq": "16:25",
+          "duration_minutes": 101,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO18",
+          "origin": "BNA",
+          "destination": "DFW",
+          "departure_hq": "18:54",
+          "duration_minutes": 117,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1924,
+      "name": "4- FLL/DFW/PHL",
+      "status": "live",
+      "source": "https://lax.airline.game/schedules/1924",
+      "flights": [
+        {
+          "number": "GO19",
+          "origin": "FLL",
+          "destination": "BNA",
+          "departure_hq": "05:30",
+          "duration_minutes": 132,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO20",
+          "origin": "BNA",
+          "destination": "FLL",
+          "departure_hq": "08:30",
+          "duration_minutes": 122,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO21",
+          "origin": "FLL",
+          "destination": "DFW",
+          "departure_hq": "11:20",
+          "duration_minutes": 177,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO22",
+          "origin": "DFW",
+          "destination": "FLL",
+          "departure_hq": "15:05",
+          "duration_minutes": 153,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO23",
+          "origin": "FLL",
+          "destination": "PHL",
+          "departure_hq": "18:26",
+          "duration_minutes": 147,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO24",
+          "origin": "PHL",
+          "destination": "FLL",
+          "departure_hq": "21:41",
+          "duration_minutes": 154,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1925,
+      "name": "5- BOS/DEN",
+      "status": "live",
+      "source": "https://lax.airline.game/schedules/1925",
+      "flights": [
+        {
+          "number": "GO25",
+          "origin": "BOS",
+          "destination": "BNA",
+          "departure_hq": "05:00",
+          "duration_minutes": 155,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO26",
+          "origin": "BNA",
+          "destination": "DEN",
+          "departure_hq": "08:30",
+          "duration_minutes": 165,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO27",
+          "origin": "DEN",
+          "destination": "BNA",
+          "departure_hq": "12:03",
+          "duration_minutes": 141,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO28",
+          "origin": "BNA",
+          "destination": "BOS",
+          "departure_hq": "15:12",
+          "duration_minutes": 135,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO29",
+          "origin": "BOS",
+          "destination": "BNA",
+          "departure_hq": "18:15",
+          "duration_minutes": 155,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO30",
+          "origin": "BNA",
+          "destination": "BOS",
+          "departure_hq": "21:38",
+          "duration_minutes": 135,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1926,
+      "name": "6- DEN/DFW/LAS(DENturn)",
+      "status": "live",
+      "source": "https://lax.airline.game/schedules/1926",
+      "flights": [
+        {
+          "number": "GO36",
+          "origin": "LAS",
+          "destination": "DEN",
+          "departure_hq": "01:59",
+          "duration_minutes": 101,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO31",
+          "origin": "DEN",
+          "destination": "BNA",
+          "departure_hq": "05:15",
+          "duration_minutes": 141,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO32",
+          "origin": "BNA",
+          "destination": "DFW",
+          "departure_hq": "09:09",
+          "duration_minutes": 117,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO33",
+          "origin": "DFW",
+          "destination": "BNA",
+          "departure_hq": "11:54",
+          "duration_minutes": 101,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO34",
+          "origin": "BNA",
+          "destination": "DEN",
+          "departure_hq": "14:23",
+          "duration_minutes": 165,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO35",
+          "origin": "DEN",
+          "destination": "LAS",
+          "departure_hq": "17:56",
+          "duration_minutes": 116,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1953,
+      "name": "7-PNS/LGA/STL",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/1953",
+      "flights": [
+        {
+          "number": "GO37",
+          "origin": "PNS",
+          "destination": "BNA",
+          "departure_hq": "06:00",
+          "duration_minutes": 80,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO39",
+          "origin": "BNA",
+          "destination": "LGA",
+          "departure_hq": "08:30",
+          "duration_minutes": 116,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO40",
+          "origin": "LGA",
+          "destination": "BNA",
+          "departure_hq": "11:14",
+          "duration_minutes": 133,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO41",
+          "origin": "BNA",
+          "destination": "STL",
+          "departure_hq": "14:15",
+          "duration_minutes": 70,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO42",
+          "origin": "STL",
+          "destination": "BNA",
+          "departure_hq": "16:13",
+          "duration_minutes": 64,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO38",
+          "origin": "BNA",
+          "destination": "PNS",
+          "departure_hq": "18:30",
+          "duration_minutes": 81,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1958,
+      "name": "8- OMA/YYC",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/1958",
+      "flights": [
+        {
+          "number": "GO43",
+          "origin": "OMA",
+          "destination": "BNA",
+          "departure_hq": "06:00",
+          "duration_minutes": 100,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO57",
+          "origin": "BNA",
+          "destination": "YYC",
+          "departure_hq": "08:30",
+          "duration_minutes": 246,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO58",
+          "origin": "YYC",
+          "destination": "BNA",
+          "departure_hq": "13:29",
+          "duration_minutes": 215,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO46",
+          "origin": "BNA",
+          "destination": "OMA",
+          "departure_hq": "18:22",
+          "duration_minutes": 113,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1959,
+      "name": "9- LAX/ATL/MDW",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/1959",
+      "flights": [
+        {
+          "number": "GO47",
+          "origin": "LAX",
+          "destination": "BNA",
+          "departure_hq": "01:55",
+          "duration_minutes": 224,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO48",
+          "origin": "BNA",
+          "destination": "ATL",
+          "departure_hq": "06:27",
+          "duration_minutes": 58,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO49",
+          "origin": "ATL",
+          "destination": "BNA",
+          "departure_hq": "08:13",
+          "duration_minutes": 62,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO50",
+          "origin": "BNA",
+          "destination": "MDW",
+          "departure_hq": "10:30",
+          "duration_minutes": 82,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO51",
+          "origin": "MDW",
+          "destination": "BNA",
+          "departure_hq": "12:40",
+          "duration_minutes": 80,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO52",
+          "origin": "BNA",
+          "destination": "LAX",
+          "departure_hq": "14:48",
+          "duration_minutes": 265,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1960,
+      "name": "10- BNA/SEA(LAXturn)",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/1960",
+      "flights": [
+        {
+          "number": "GO53",
+          "origin": "BNA",
+          "destination": "SEA",
+          "departure_hq": "08:30",
+          "duration_minutes": 283,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO54",
+          "origin": "SEA",
+          "destination": "LAX",
+          "departure_hq": "14:06",
+          "duration_minutes": 143,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO55",
+          "origin": "LAX",
+          "destination": "SEA",
+          "departure_hq": "17:17",
+          "duration_minutes": 148,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO56",
+          "origin": "SEA",
+          "destination": "BNA",
+          "departure_hq": "20:33",
+          "duration_minutes": 243,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2257,
+      "name": "11- BNA/KEF",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/2257",
+      "flights": [
+        {
+          "number": "GO59",
+          "origin": "BNA",
+          "destination": "KEF",
+          "departure_hq": "08:30",
+          "duration_minutes": 389,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO60",
+          "origin": "KEF",
+          "destination": "BNA",
+          "departure_hq": "23:40",
+          "duration_minutes": 447,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2267,
+      "name": "12- MCO/SJU",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/2267",
+      "flights": [
+        {
+          "number": "GO63",
+          "origin": "MCO",
+          "destination": "BNA",
+          "departure_hq": "04:00",
+          "duration_minutes": 111,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO64",
+          "origin": "BNA",
+          "destination": "SJU",
+          "departure_hq": "08:30",
+          "duration_minutes": 223,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO65",
+          "origin": "SJU",
+          "destination": "BNA",
+          "departure_hq": "13:03",
+          "duration_minutes": 252,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO66",
+          "origin": "BNA",
+          "destination": "MCO",
+          "departure_hq": "18:10",
+          "duration_minutes": 103,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2361,
+      "name": "13- SFO/FLL/MDW",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/2361",
+      "flights": [
+        {
+          "number": "GO67",
+          "origin": "SFO",
+          "destination": "BNA",
+          "departure_hq": "01:30",
+          "duration_minutes": 241,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO69",
+          "origin": "BNA",
+          "destination": "FLL",
+          "departure_hq": "06:30",
+          "duration_minutes": 122,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO70",
+          "origin": "FLL",
+          "destination": "BNA",
+          "departure_hq": "09:30",
+          "duration_minutes": 132,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO71",
+          "origin": "BNA",
+          "destination": "MDW",
+          "departure_hq": "12:30",
+          "duration_minutes": 82,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO72",
+          "origin": "MDW",
+          "destination": "BNA",
+          "departure_hq": "14:40",
+          "duration_minutes": 80,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO73",
+          "origin": "BNA",
+          "destination": "SFO",
+          "departure_hq": "16:48",
+          "duration_minutes": 286,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2362,
+      "name": "14- MCI/CUN",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/2362",
+      "flights": [
+        {
+          "number": "GO76",
+          "origin": "MCI",
+          "destination": "BNA",
+          "departure_hq": "06:30",
+          "duration_minutes": 87,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO74",
+          "origin": "BNA",
+          "destination": "CUN",
+          "departure_hq": "09:30",
+          "duration_minutes": 156,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO75",
+          "origin": "CUN",
+          "destination": "BNA",
+          "departure_hq": "12:54",
+          "duration_minutes": 155,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO77",
+          "origin": "BNA",
+          "destination": "MCI",
+          "departure_hq": "17:50",
+          "duration_minutes": 98,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2364,
+      "name": "15 LAS/LAS",
+      "status": "draft",
+      "source": "https://lax.airline.game/schedules/2364",
+      "flights": [
+        {
+          "number": "GO78",
+          "origin": "LAS",
+          "destination": "BNA",
+          "departure_hq": "01:59",
+          "duration_minutes": 201,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO81",
+          "origin": "BNA",
+          "destination": "LAS",
+          "departure_hq": "08:30",
+          "duration_minutes": 238,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO82",
+          "origin": "LAS",
+          "destination": "BNA",
+          "departure_hq": "13:30",
+          "duration_minutes": 201,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "number": "GO83",
+          "origin": "BNA",
+          "destination": "LAS",
+          "departure_hq": "18:10",
+          "duration_minutes": 238,
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  ]
+}

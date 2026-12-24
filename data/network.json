@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "source": "Go! configured network including prepared schedules at owner request; omitted unused MCO–SJU market after checking schedule 12.",
+  "source": "All 15 weekly schedule planners checked December 23, 2026: 6 live, 9 draft, 76 daily flight legs. Latest editor patterns included as operated at owner request.",
   "destinations": [
     {
       "code": "BNA",
@@ -267,36 +267,80 @@
         "license": "Unsplash License"
       },
       "photo_position": "50% 0%"
+    },
+    {
+      "code": "SFO",
+      "city": "San Francisco",
+      "region": "California",
+      "photo": true,
+      "alt": "The Golden Gate Bridge spanning San Francisco Bay",
+      "photo_src": "https://images.unsplash.com/photo-1788749372794-452fe6a020ed?auto=format&fit=crop&fm=jpg&q=75&w=800",
+      "photo_position": "50% 0%",
+      "photo_credit": {
+        "author": "Jason Leung",
+        "source": "https://unsplash.com/photos/golden-gate-bridge-in-san-francisco-Lq0U9ReTNrc",
+        "license": "Unsplash License"
+      }
+    },
+    {
+      "code": "MCI",
+      "city": "Kansas City",
+      "region": "Missouri",
+      "photo": true,
+      "alt": "Kansas City skyline beneath a blue sky",
+      "photo_src": "https://images.unsplash.com/photo-1681131137999-94c0110d03ad?auto=format&fit=crop&fm=jpg&q=75&w=800",
+      "photo_position": "50% 45%",
+      "photo_credit": {
+        "author": "Kate Torline",
+        "source": "https://unsplash.com/photos/a-view-of-a-city-with-tall-buildings-6vyEqeEwVwg",
+        "license": "Unsplash License"
+      }
+    },
+    {
+      "code": "CUN",
+      "city": "Cancún",
+      "region": "Quintana Roo, Mexico",
+      "photo": true,
+      "alt": "Palm trees and turquoise Caribbean water in Cancún",
+      "photo_src": "https://images.unsplash.com/photo-1664391962077-fa8e499d5365?auto=format&fit=crop&fm=jpg&q=75&w=800",
+      "photo_position": "50% 55%",
+      "photo_credit": {
+        "author": "Dana Malave",
+        "source": "https://unsplash.com/photos/a-beach-with-palm-trees-and-a-body-of-water-jWSVUDF6GUw",
+        "license": "Unsplash License"
+      }
     }
   ],
   "connections": {
+    "MCO": [
+      "BNA"
+    ],
     "BNA": [
       "ATL",
       "BOS",
+      "CUN",
       "DEN",
       "DFW",
       "FLL",
       "KEF",
+      "LAS",
       "LAX",
       "LGA",
+      "MCI",
       "MCO",
       "MDW",
       "OMA",
       "PHL",
       "PNS",
       "SEA",
+      "SFO",
       "SJU",
       "STL",
       "YYC"
     ],
-    "ATL": [
-      "BNA"
-    ],
-    "BOS": [
-      "BNA"
-    ],
-    "YYC": [
-      "BNA"
+    "PHL": [
+      "BNA",
+      "FLL"
     ],
     "MDW": [
       "BNA"
@@ -305,49 +349,61 @@
       "BNA",
       "FLL"
     ],
-    "DEN": [
-      "BNA",
-      "LAS"
-    ],
     "FLL": [
       "BNA",
       "DFW",
       "PHL"
     ],
-    "KEF": [
+    "BOS": [
       "BNA"
     ],
+    "DEN": [
+      "BNA",
+      "LAS"
+    ],
     "LAS": [
+      "BNA",
       "DEN"
     ],
-    "LAX": [
-      "BNA",
-      "SEA"
+    "PNS": [
+      "BNA"
     ],
     "LGA": [
+      "BNA"
+    ],
+    "STL": [
       "BNA"
     ],
     "OMA": [
       "BNA"
     ],
-    "MCO": [
+    "YYC": [
       "BNA"
     ],
-    "PNS": [
-      "BNA"
-    ],
-    "PHL": [
+    "LAX": [
       "BNA",
-      "FLL"
+      "SEA"
     ],
-    "SJU": [
+    "ATL": [
       "BNA"
     ],
     "SEA": [
       "BNA",
       "LAX"
     ],
-    "STL": [
+    "KEF": [
+      "BNA"
+    ],
+    "SJU": [
+      "BNA"
+    ],
+    "SFO": [
+      "BNA"
+    ],
+    "MCI": [
+      "BNA"
+    ],
+    "CUN": [
       "BNA"
     ]
   },
