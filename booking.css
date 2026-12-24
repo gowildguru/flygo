@@ -4,3 +4,37 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .date-change{color:#b42318;font-size:13px;font-weight:700;vertical-align:super;white-space:nowrap;margin-left:2px}.flight-time .date-change{font-size:14px}.seasonal-result{display:block;color:var(--blue);background:var(--aqua);border-radius:999px;padding:2px 8px;font-size:11px;margin:7px auto 0;width:fit-content}
 .traveler-field{font-size:14px;font-weight:700;color:var(--blue-dark);display:flex;flex-direction:column;gap:7px}.traveler-picker{position:relative;min-width:175px}.traveler-picker>summary{cursor:pointer;font-size:14px;font-weight:400;border:1px solid #b7cbdc;border-radius:999px;padding:8px 16px;min-height:40px;background:white;list-style:none;max-width:290px}.traveler-picker>summary::-webkit-details-marker{display:none}.traveler-picker[open]>summary{border-color:var(--blue);box-shadow:0 0 0 2px #b1e3e5}.traveler-popover{position:absolute;z-index:20;top:calc(100% + 10px);left:0;width:330px;max-width:calc(100vw - 56px);border:1px solid var(--line);border-radius:20px;background:white;box-shadow:0 15px 45px #12365d26;padding:20px}.traveler-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 0;border-bottom:1px solid var(--line)}.traveler-row label{font-size:17px;gap:3px}.traveler-row label small{font-size:12px;font-weight:400;color:var(--muted)}.traveler-stepper{display:flex;align-items:center;gap:5px}.traveler-stepper button{width:36px;height:36px;border-radius:50%;border:1px solid var(--blue);color:var(--blue);background:white;font:inherit;font-size:23px;cursor:pointer;line-height:1}.traveler-stepper input{font:inherit;font-size:16px;text-align:center;width:35px;border:0;background:white;color:var(--blue-dark);padding:5px 0;appearance:textfield;-moz-appearance:textfield}.traveler-stepper input::-webkit-inner-spin-button,.traveler-stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.traveler-help{font-size:12px;font-weight:400;color:var(--muted);margin-top:15px}.traveler-done{border:0;font:inherit;font-size:14px;padding:9px 20px;display:block;margin:15px 0 0 auto;cursor:pointer}@media(max-width:700px){.traveler-picker{min-width:150px}.traveler-picker>summary{max-width:190px;font-size:13px}.traveler-popover{left:auto;right:0;max-width:calc(100vw - 80px);width:320px}.traveler-row{gap:7px}.traveler-row label{font-size:15px}.traveler-row label small{font-size:11px}.traveler-stepper{gap:1px}.traveler-stepper button{width:32px;height:32px}}
+
+/* A compact desktop search card sits beside the welcome copy over the hero. */
+.welcome-hero{position:relative}
+@media(min-width:1000px){
+ .welcome-hero .hero{min-height:600px}
+ .welcome-hero .hero-copy{width:min(1220px,calc(100% - 80px));padding:65px 465px 100px 0;margin:auto}
+ .welcome-hero .hero-copy h1{font-size:clamp(52px,5vw,76px)}
+ .welcome-hero .hero-copy>p:not(.eyebrow){font-size:18px}
+ .welcome-hero .hero-controls{left:max(40px,calc((100% - 1220px)/2));right:auto;bottom:24px;width:fit-content}
+ .welcome-hero .home-search{position:absolute;z-index:3;right:max(40px,calc((100% - 1220px)/2));top:50%;transform:translateY(-50%);width:420px;margin:0;padding:22px;border-radius:22px;box-shadow:0 12px 40px #052e6350;background:rgba(255,255,255,.97)}
+ .welcome-hero .home-search-heading{display:block;margin-bottom:15px}
+ .welcome-hero .home-search-heading h2{font-size:27px;margin-bottom:8px}
+ .welcome-hero .home-search-heading .demo-tag{font-size:10px;padding:4px 9px}
+ .welcome-hero .home-search .search-options{display:grid;grid-template-columns:1fr 1.3fr;gap:10px 12px;margin-bottom:14px}
+ .welcome-hero .home-search .search-options .nonstop-filter{grid-column:1/-1;flex-direction:row;margin:0;font-size:12px;gap:7px}
+ .welcome-hero .home-search .search-options .nonstop-filter input{width:15px;height:15px;margin:0}
+ .welcome-hero .home-search .traveler-picker{min-width:0}
+ .welcome-hero .home-search .traveler-picker>summary{font-size:13px;max-width:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:8px 13px}
+ .welcome-hero .home-search .traveler-popover{left:auto;right:0;width:330px;white-space:normal}
+ .welcome-hero .home-search .search-fields{display:grid;position:relative;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+ .welcome-hero .home-search .search-fields>label:nth-of-type(1){grid-column:1;grid-row:1}
+ .welcome-hero .home-search .search-fields>label:nth-of-type(2){grid-column:2;grid-row:1}
+ .welcome-hero .home-search .search-fields>label:nth-of-type(3){grid-column:1;grid-row:2}
+ .welcome-hero .home-search .search-fields>label:nth-of-type(4){grid-column:2;grid-row:2}
+ .welcome-hero .home-search .search-fields .swap-airports{position:absolute;right:0;top:-3px;min-height:22px;padding:2px 9px;font-size:10px;margin:0}
+ .welcome-hero .home-search .search-fields .search-submit{grid-column:1/-1;grid-row:3;min-height:43px;padding:11px 18px;font-size:16px;margin-top:1px}
+ .welcome-hero .home-search .flight-search label,.welcome-hero .home-search .traveler-field{font-size:12px;gap:5px}
+ .welcome-hero .home-search .flight-search select,.welcome-hero .home-search .flight-search input[type=date]{font-size:14px;padding:10px 12px;min-height:42px}
+ .welcome-hero .home-search .search-options select{min-height:38px;padding:8px 12px;font-size:13px}
+ .welcome-hero .home-search .home-demo-note{font-size:11px;line-height:1.45;margin-top:13px}
+ .welcome-hero .home-search .traveler-row label{font-size:17px}
+ .welcome-hero .home-search .search-error{font-size:13px;margin-top:10px}
+}
+@media(min-width:1500px){.welcome-hero .hero{min-height:620px}}
