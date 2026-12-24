@@ -12,3 +12,25 @@
 
 /* The people and products behind How we Go! */
 .local-flavor{padding-top:78px}.local-flavor .section-heading{align-items:flex-end}.local-flavor h3{font-size:clamp(32px,3vw,43px);color:var(--blue);letter-spacing:-.02em}.local-flavor .section-heading>p{color:#345d76}.flavor-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.flavor-card{background:white;border-radius:13px;overflow:hidden;display:flex;flex-direction:column;min-width:0}.flavor-image{height:230px;overflow:hidden;display:flex;justify-content:center;align-items:center}.flavor-image svg{display:block;width:100%;height:100%;padding:16px;overflow:hidden}.flavor-image--aqua{background:var(--aqua)}.flavor-image--orange{background:var(--orange)}.flavor-image--cream{background:#ffedcd}.flavor-copy{padding:23px;display:flex;flex:1;flex-direction:column}.flavor-origin{font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}.flavor-copy h4{font-size:24px;color:var(--blue);line-height:1.12;margin:0}.flavor-copy>p{font-size:16px;color:var(--muted);margin:15px 0 22px}.flavor-copy .text-link{margin-top:auto;font-size:13px;padding:10px 12px;align-self:flex-start}.dolly-feature{display:grid;grid-template-columns:1fr 1fr;gap:60px;background:#fff1d8;border-radius:15px;padding:45px;margin-top:50px;color:var(--blue-dark)}.dolly-quote{display:flex;flex-direction:column;justify-content:center}.dolly-quote blockquote{margin:0}.dolly-quote blockquote p{font-size:clamp(25px,2.5vw,35px);line-height:1.35;font-style:italic;color:var(--blue)}.dolly-quote cite{display:block;margin-top:21px;font-size:17px;font-style:normal}.dolly-quote cite a{text-decoration:underline;text-underline-offset:4px}.ambition-offer h3{font-size:36px;color:var(--blue);margin:20px 0}.ambition-offer>p{font-size:17px;line-height:1.55}.ambition-offer .button{font-size:15px;margin-top:24px}.ambition-offer .pill{font-size:10px;letter-spacing:.04em;border-color:#c9ab72}.local-flavor svg image{pointer-events:none}@media(max-width:1100px){.flavor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dolly-feature{gap:35px;padding:32px}.flavor-image{height:240px}}@media(max-width:700px){.local-flavor{padding-top:52px}.flavor-grid{grid-template-columns:1fr;gap:23px}.flavor-image{height:240px}.flavor-copy{padding:25px}.flavor-copy h4{font-size:28px}.flavor-copy>p{font-size:17px}.flavor-copy .text-link{font-size:14px}.dolly-feature{grid-template-columns:1fr;gap:32px;padding:26px;margin-top:35px}.dolly-quote blockquote p{font-size:28px}.ambition-offer h3{font-size:33px}.ambition-offer>p{font-size:17px}.ambition-offer .button{font-size:14px;max-width:100%}}
+
+/* Keep onboard photography and product art compact at every viewport size. */
+.menu-art.onboard-scene{width:100%;max-width:360px;justify-self:center}
+.onboard-scene>img{width:100%;max-height:360px;object-fit:cover}
+.flavor-grid .flavor-image{height:150px;min-height:150px;max-height:150px;padding:12px}
+.flavor-image>img,.flavor-image>svg{width:100%;height:100%;max-width:220px;max-height:126px;object-fit:contain;padding:0;flex-shrink:1}
+.flavor-image>img.flavor-brand-logo{max-width:240px}
+@media(max-width:700px){.menu-art.onboard-scene{max-width:280px}.onboard-scene>img{max-height:280px}.flavor-grid .flavor-image{height:140px;min-height:140px;max-height:140px}.flavor-image>img,.flavor-image>svg{max-height:116px}}
+
+/* Every slide fills one clipped photo frame; no offset image layer below it. */
+.hero-photo{inset:0;width:100%;height:100%;overflow:hidden}
+.hero-slide{overflow:hidden}
+.hero-photo .hero-slide img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover}
+@media(max-width:700px){
+ .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;background:var(--blue-dark)}
+ .hero:after{display:none}
+ .hero-copy{width:100%;padding:32px 22px 34px;margin:0}
+ .hero-photo{position:relative;inset:auto;width:100%;height:clamp(210px,49vw,340px);flex:none;z-index:0}
+ .hero-photo .hero-slide--crew img{object-position:65% 50%}
+ .hero-photo .hero-slide--aircraft img{object-position:50% 52%}
+ .hero-controls{z-index:1;bottom:14px;right:14px}
+}
