@@ -13,7 +13,8 @@
         "author": "Ricky Beron",
         "source": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-neon-signs-Ofnx8Ju7Lgc",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 60%"
     },
     {
       "code": "ATL",
@@ -26,7 +27,8 @@
         "author": "Lance Asper",
         "source": "https://unsplash.com/photos/a-city-with-tall-buildings-9fxD3UW_C1I",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 10%"
     },
     {
       "code": "BOS",
@@ -39,7 +41,8 @@
         "author": "Getty Images",
         "source": "https://unsplash.com/photos/a-long-exposure-of-lights-in-the-streets-of-boston-massachusetts-near-the-old-state-house-museum-cd5lBbjeOs4",
         "license": "Unsplash+ license confirmed by owner"
-      }
+      },
+      "photo_position": "50% 20%"
     },
     {
       "code": "YYC",
@@ -52,7 +55,8 @@
         "author": "John Lee",
         "source": "https://unsplash.com/photos/scenery-of-mountain-oMneOBYhJxY",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 0%"
     },
     {
       "code": "MDW",
@@ -65,7 +69,8 @@
         "author": "Pedro Lastra",
         "source": "https://unsplash.com/photos/white-and-brown-city-buildings-during-daytime-Nyvq2juw4_o",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 25%"
     },
     {
       "code": "DFW",
@@ -78,7 +83,8 @@
         "author": "Alexen V",
         "source": "https://unsplash.com/photos/a-view-of-a-city-at-night-from-the-top-of-a-building-ZOdBVVQXer4",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 15%"
     },
     {
       "code": "DEN",
@@ -91,7 +97,8 @@
         "author": "Nils Huenerfuerst",
         "source": "https://unsplash.com/photos/the-sun-is-setting-over-a-large-city-OVE2SA0TVJE",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 50%"
     },
     {
       "code": "FLL",
@@ -104,7 +111,8 @@
         "author": "Estera",
         "source": "https://unsplash.com/photos/white-wooden-lifeguard-house-on-beach-during-daytime-fg1cPCm36jI",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 50%"
     },
     {
       "code": "KEF",
@@ -117,7 +125,8 @@
         "author": "Tucker Monticelli",
         "source": "https://unsplash.com/photos/blue-and-white-building-near-body-of-water-during-daytime-xzKBI5_ZlWs",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 40%"
     },
     {
       "code": "LAS",
@@ -130,7 +139,8 @@
         "author": "Scott K",
         "source": "https://unsplash.com/photos/las-vegas-strip-with-bellagio-fountains-at-twilight-jlTy96QYNRU",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 30%"
     },
     {
       "code": "LAX",
@@ -143,7 +153,8 @@
         "author": "Josh Miller",
         "source": "https://unsplash.com/photos/aerial-photo-of-city-x0jaoF-qPCU",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 75%"
     },
     {
       "code": "LGA",
@@ -156,7 +167,8 @@
         "author": "Yilei (Jerry) Bao",
         "source": "https://unsplash.com/photos/new-york-city-skyline-at-night-with-tall-buildings-hGiIm9_993Y",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 0%"
     },
     {
       "code": "OMA",
@@ -169,7 +181,8 @@
         "author": "Tim Umphreys",
         "source": "https://unsplash.com/photos/a-city-skyline-is-reflected-in-a-body-of-water-rtk3UhhCJEE",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 15%"
     },
     {
       "code": "MCO",
@@ -182,7 +195,8 @@
         "author": "Mick Haupt",
         "source": "https://unsplash.com/photos/a-body-of-water-surrounded-by-tall-buildings-kr0aojmITZc",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 0%"
     },
     {
       "code": "PNS",
@@ -195,7 +209,8 @@
         "author": "Taylor Cole",
         "source": "https://unsplash.com/photos/a-view-of-the-ocean-from-a-sandy-beach-EnDctvRPQzw",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 75%"
     },
     {
       "code": "PHL",
@@ -208,7 +223,8 @@
         "author": "jing chen",
         "source": "https://unsplash.com/photos/philadelphia-skyline-with-historic-buildings-and-modern-skyscrapers-t6lFpbk_cUA",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 35%"
     },
     {
       "code": "SJU",
@@ -221,7 +237,8 @@
         "author": "Zixi Zhou",
         "source": "https://unsplash.com/photos/a-row-of-colorful-buildings-on-a-city-street-c8-XRo4a_VM",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 50%"
     },
     {
       "code": "SEA",
@@ -234,7 +251,8 @@
         "author": "Evan Clark",
         "source": "https://unsplash.com/photos/a-view-of-the-seattle-skyline-with-the-space-needle-in-the-foreground-mfG_xnTm2XU",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 18%"
     },
     {
       "code": "STL",
@@ -247,7 +265,8 @@
         "author": "Eric R.",
         "source": "https://unsplash.com/photos/the-gateway-arch-against-a-clear-blue-sky-JJAwrUI2AyA",
         "license": "Unsplash License"
-      }
+      },
+      "photo_position": "50% 0%"
     }
   ],
   "connections": {

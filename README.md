@@ -18,8 +18,12 @@ Run `python3 -m http.server 8000` from this directory, then open http://localhos
 - **Announcements:** edit or add articles in the news section. Iceland is presented as part of the network at the owner’s request. The original menu PDF remains unchanged.
 - **Images:** supplied assets are stored locally in `assets/`. The intro offer and wide wordmark are retained for later use but are not displayed because the fare terms and displayed domain have not been established for the site.
 
-The only external runtime dependency is Google Fonts. If unavailable, the site falls back to Trebuchet MS or sans-serif. Navigation, menu download, and timetable disclosure work without JavaScript. `app.js` only updates the footer year.
+The only external runtime dependency is Google Fonts. If unavailable, the site falls back to Trebuchet MS or sans-serif. Navigation, menu download, and timetable disclosure work without JavaScript. `app.js` updates the footer year and rotates the header photos every seven seconds. The slideshow starts with the waving team, offers manual selection and pause/play controls, pauses when offscreen or unfocused, and respects reduced-motion preferences. Without JavaScript, the team photo remains visible.
 
 ## Flipbook menu
 
 `menu.html` displays the six supplied PDF pages as a page-turn booklet, with next/previous buttons, a page selector, swipe and keyboard controls, reduced-motion support, and original PDF links. No third-party viewer library is used. After a PDF update, regenerate the six page images in `assets/menu-pages/` and update page labels and counts in `menu.js` and `menu.html`.
+
+## How we Go!
+
+The onboard section includes the menu, service photo, and A touch of local flavor cards for TennPop, Diskin Cider, Nashville Barrel Co., and Dolly Parton’s Cup of Ambition. Product pictures are clipped directly from the supplied menu page image, with company links alongside the descriptions. Update these crops if the menu page layout changes. The Imagination Library feature states the owner’s offer: free bottomless Cup of Ambition coffee for every customer with a donation of $2 or more. The original PDF is unchanged.

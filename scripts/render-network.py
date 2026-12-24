@@ -28,8 +28,9 @@ cards=[]
 for c in sorted((c for c in cities.values() if c['code']!='BNA'),key=lambda c:c['city']):
     code=c['code']
     src=c.get('photo_src') or f'assets/destinations/{code.lower()}.jpg'
+    position=c.get('photo_position','50% 50%')
     if c.get('photo'):
-        visual=f'<img class="destination-photo" src="{escape(src)}" alt="{escape(c["alt"])}" width="960" height="640" loading="lazy">'
+        visual=f'<img class="destination-photo" style="object-position:{escape(position)}" src="{escape(src)}" alt="{escape(c["alt"])}" width="960" height="640" loading="lazy">'
     else:
         visual=f'<div class="destination-sky" aria-hidden="true"><span>{code}</span><small>Let’s Go!</small></div>'
     cards.append(f'<article class="destination-card" id="destination-{code.lower()}">{visual}<div class="destination-card-copy"><div class="destination-card-heading"><span class="airport-code">{code}</span><h3>{escape(c["city"])}<small>{escape(c["region"])}</small></h3></div>{connections(code)}</div></article>')
